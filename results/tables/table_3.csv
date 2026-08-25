@@ -1,0 +1,52 @@
+Characteristic,aOR,95% CI,P-value
+Age group (years),,,
+20–24,Reference,—,—
+25–29,0.39,0.31–0.49,<0.001
+30–34,0.28,0.22–0.36,<0.001
+35–39,0.17,0.13–0.23,<0.001
+40–44,0.13,0.09–0.19,<0.001
+45–49,0.11,0.07–0.16,<0.001
+Education,,,
+No education,Reference,—,—
+Primary,1.45,1.16–1.81,0.001
+Secondary,1.85,1.20–2.84,0.005
+Higher,0.82,0.45–1.51,0.527
+Household wealth,,,
+Lowest,Reference,—,—
+Second,0.90,0.71–1.15,0.394
+Middle,1.00,0.73–1.38,0.996
+Fourth,1.04,0.76–1.44,0.791
+Highest,0.92,0.66–1.28,0.621
+Residence,,,
+Urban,Reference,—,—
+Rural,0.86,0.66–1.12,0.251
+Nomadic,1.09,0.78–1.53,0.615
+Number of children,,,
+0–2,Reference,—,—
+3–5,2.80,2.25–3.47,<0.001
+6+,5.24,4.04–6.83,<0.001
+Births in preceding 5 years,,,
+0,Reference,—,—
+1,0.74,0.60–0.92,0.007
+2,0.74,0.59–0.91,0.005
+3+,0.46,0.35–0.61,<0.001
+Fertility desire,,,
+Wants another child,Reference,—,—
+Undecided,0.84,0.67–1.05,0.124
+Wants no more,1.11,0.90–1.38,0.324
+Declared infecund,1.04,0.66–1.62,0.874
+Mobile-phone ownership,,,
+Yes,Reference,—,—
+No,1.33,1.12–1.58,0.001
+Participation in decisions concerning husband's money,,,
+Others decide,Reference,—,—
+Respondent participates,1.15,0.99–1.33,0.062
+House ownership,,,
+Does not own,Reference,—,—
+Owns,0.89,0.77–1.03,0.124
+Region,,,
+Awdal,Reference,—,—
+Woqooyi Galbeed,0.92,0.70–1.21,0.553
+Togdheer,0.86,0.65–1.13,0.278
+Sool,0.53,0.39–0.70,<0.001
+Sanaag,0.52,0.39–0.70,<0.001

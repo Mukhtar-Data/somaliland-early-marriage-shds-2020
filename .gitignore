@@ -1,0 +1,17 @@
+# Restricted survey microdata and locally derived microdata
+*.sav
+*.dta
+
+# Stata working files
+*.log
+*.smcl
+*.gph
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local pre-scrub manuscript copy; never publish
+manuscript/*NOT_FOR_PUBLICATION*.docx
+results/figures/*NOT_FOR_PUBLICATION*.png

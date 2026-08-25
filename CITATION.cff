@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Early Marriage Among Ever-Married Women in Somaliland using the 2020 Somali Health and Demographic Survey"
+authors:
+  - family-names: Mohamed
+    given-names: Mukhtar Abdi
+repository-code: "https://github.com/Mukhtar-Data/somaliland-early-marriage-shds-2020"
+type: dataset
+date-released: 2026-08-25
+

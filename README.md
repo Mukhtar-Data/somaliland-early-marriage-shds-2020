@@ -78,4 +78,3 @@ results/      Extracted non-confidential tables and figures
 references/   Reference-material inventory; PDFs are not redistributed
 manuscript/   Publication-status note; manuscript withheld pending review
 ```
-
